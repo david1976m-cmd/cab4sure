@@ -1,0 +1,8 @@
+{
+  "name": "@workspace/cab4sure-shared",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./booking-proof": "./src/booking-proof.ts"
+  }
+}

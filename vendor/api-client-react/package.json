@@ -1,0 +1,14 @@
+{
+  "name": "@workspace/api-client-react",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.21"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Cab4Sure Booking-app",
+    "slug": "cab4sure-booking-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "cab4sure-booking-app",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "bundleIdentifier": "nl.cab4sure.booking",
+      "appleTeamId": "2H2865794C",
+      "entitlements": {
+        "com.apple.developer.devicecheck.appattest-environment": "development"
+      },
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "nl.cab4sure.booking",
+      "versionCode": 1
+    },
+    "extra": {
+      "playIntegrityCloudProjectNumber": "996777708381"
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": true
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
